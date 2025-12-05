@@ -133,7 +133,7 @@ typing-extensions==4.5.0
     #   starlette
 tzdata==2023.3
     # via pandas
-urllib3==1.26.15
+urllib3==2.6.0
     # via requests
 uvicorn==0.21.1
     # via vetiver
