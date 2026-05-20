@@ -38,7 +38,7 @@ httpx==0.24.0
     # via vetiver
 humanize==4.6.0
     # via pins
-idna==3.4
+idna==3.15
     # via
     #   anyio
     #   httpx
