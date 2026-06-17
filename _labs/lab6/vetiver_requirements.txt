@@ -84,7 +84,7 @@ pydantic==1.10.7
     # via
     #   fastapi
     #   vetiver
-pyjwt==2.6.0
+pyjwt==2.13.0
     # via rsconnect-python
 pyproject-hooks==1.0.0
     # via build
